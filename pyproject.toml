@@ -13,6 +13,10 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
 
+[project.scripts]
+inkling-lab = "inkling_lab.cli:main"
+inkling-lab-gui = "inkling_lab.gui:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
